@@ -1,0 +1,117 @@
+:root {
+    --slate-dark: #0f172a;
+    --lost-color: #d97706;   /* Amber for Lost */
+    --lost-hover: #b45309;
+    --found-color: #0d9488;  /* Teal for Found */
+    --found-hover: #0f766e;
+    --bg-canvas: #f8fafc;
+}
+
+body {
+    background-color: var(--bg-canvas);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #334155;
+}
+
+.bg-slate {
+    background-color: var(--slate-dark);
+}
+
+.text-brand {
+    color: #f59e0b;
+}
+
+.main-card {
+    border-radius: 16px;
+    overflow: hidden;
+    display: none; /* Animated in by jQuery */
+}
+
+/* Dynamic Header Themes */
+.header-lost {
+    background: linear-gradient(135deg, #0f172a 0%, #b45309 100%);
+    transition: background 0.3s ease;
+}
+
+.header-found {
+    background: linear-gradient(135deg, #0f172a 0%, #0d9488 100%);
+    transition: background 0.3s ease;
+}
+
+/* Toggle Switcher Buttons */
+.mode-toggle-wrapper .btn-mode {
+    border: 2px solid #e2e8f0;
+    background: #fff;
+    color: #475569;
+    font-weight: 600;
+    padding: 12px;
+    transition: all 0.25s ease;
+}
+
+#btnLost.active {
+    background-color: var(--lost-color);
+    border-color: var(--lost-color);
+    color: #fff;
+}
+
+#btnFound.active {
+    background-color: var(--found-color);
+    border-color: var(--found-color);
+    color: #fff;
+}
+
+.section-heading {
+    color: var(--slate-dark);
+    font-weight: 700;
+    border-left: 4px solid #64748b;
+    padding-left: 10px;
+}
+
+.feature-box {
+    background: #f1f5f9;
+    padding: 10px 12px 10px 34px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.feature-box:hover {
+    border-color: #94a3b8;
+    background: #e2e8f0;
+}
+
+/* Submit Buttons */
+.btn-lost {
+    background-color: var(--lost-color);
+    color: #fff;
+    border: none;
+    transition: transform 0.2s ease;
+}
+.btn-lost:hover {
+    background-color: var(--lost-hover);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.btn-found {
+    background-color: var(--found-color);
+    color: #fff;
+    border: none;
+    transition: transform 0.2s ease;
+}
+.btn-found:hover {
+    background-color: var(--found-hover);
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+#imagePreview {
+    max-height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.item-card-img {
+    height: 190px;
+    object-fit: cover;
+}
